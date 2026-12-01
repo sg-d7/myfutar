@@ -1,0 +1,7 @@
+{
+  "apiKey": "",
+  "listenAddr": ":8080",
+  "webDir": "web",
+  "settingsFile": "settings.json",
+  "language": "hu"
+}
