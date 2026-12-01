@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>myfutar</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/monitor.js" defer></script>
+</head>
+<body class="monitor">
+  <div class="screen">
+    <header class="topbar">
+      <h1 class="title" id="title"></h1>
+      <div class="status" id="status" role="status"></div>
+      <div class="clock" aria-label="Pontos idő">
+        <div><span class="time" id="clock-time">--:--</span><span class="sec" id="clock-sec"></span></div>
+        <div class="date" id="clock-date"></div>
+      </div>
+    </header>
+    <main class="grid" id="grid">
+      <div class="message"><span>Betöltés…</span></div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,18 @@
+# API-kulcsot tartalmaz, soha ne kerüljön commitba
+config.json
+settings.json
+
+# Lefordított fájlok
+*.exe
+*.test
+*.out
+
+# Go
+/vendor/
+
+# Szerkesztők és rendszer
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store

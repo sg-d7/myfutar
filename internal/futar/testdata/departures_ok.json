@@ -1,0 +1,71 @@
+{
+  "currentTime": 1764619200000,
+  "version": 3,
+  "status": "OK",
+  "code": 200,
+  "text": "OK",
+  "data": {
+    "limitExceeded": false,
+    "entry": {
+      "stopId": "BKK_F00001",
+      "routeIds": ["BKK_0070", "BKK_3040"],
+      "alertIds": [],
+      "nearbyStopIds": [],
+      "stopTimes": [
+        {
+          "stopHeadsign": "Újpalota",
+          "departureTime": 1764619800,
+          "predictedDepartureTime": 1764619860,
+          "tripId": "BKK_T1",
+          "serviceDate": "20251201",
+          "wheelchairAccessible": true
+        },
+        {
+          "stopHeadsign": "",
+          "departureTime": 1764619380,
+          "tripId": "BKK_T2"
+        },
+        {
+          "stopHeadsign": "Újpalota",
+          "departureTime": 1764619080,
+          "tripId": "BKK_T1"
+        },
+        {
+          "stopHeadsign": "Ismeretlen",
+          "departureTime": 1764619500,
+          "tripId": "BKK_T9"
+        },
+        {
+          "stopHeadsign": "Végállomás",
+          "arrivalTime": 1764619400,
+          "tripId": "BKK_T2"
+        }
+      ]
+    },
+    "references": {
+      "agencies": {},
+      "routes": {
+        "BKK_0070": {
+          "id": "BKK_0070",
+          "shortName": "7",
+          "type": "BUS",
+          "color": "1E1E1E",
+          "textColor": "FFFFFF"
+        },
+        "BKK_3040": {
+          "id": "BKK_3040",
+          "shortName": "4",
+          "type": "TRAM",
+          "color": "FFD800",
+          "textColor": "000000"
+        }
+      },
+      "trips": {
+        "BKK_T1": { "id": "BKK_T1", "routeId": "BKK_0070", "tripHeadsign": "Újpalota" },
+        "BKK_T2": { "id": "BKK_T2", "routeId": "BKK_3040", "tripHeadsign": "Széll Kálmán tér" }
+      },
+      "stops": {},
+      "alerts": {}
+    }
+  }
+}

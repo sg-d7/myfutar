@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d10">
+  <title>Beállítások – myfutar</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/settings.js" defer></script>
+</head>
+<body class="settings">
+  <header class="page-head">
+    <h1>Beállítások</h1>
+    <a class="btn ghost" href="/">Monitor</a>
+  </header>
+
+  <main id="main" hidden>
+    <section class="panel" aria-labelledby="h-display">
+      <h2 id="h-display">Kijelző</h2>
+      <label class="field">
+        <span>Cím</span>
+        <input id="title" type="text" maxlength="60" placeholder="pl. Otthon" autocomplete="off">
+      </label>
+      <div class="field-row">
+        <label class="field">
+          <span>Frissítés (mp)</span>
+          <input id="refreshSeconds" type="number" inputmode="numeric" min="15" max="300" step="5" required>
+          <small>15–300</small>
+        </label>
+        <label class="field">
+          <span>Időablak (perc)</span>
+          <input id="minutesAfter" type="number" inputmode="numeric" min="10" max="180" step="5" required>
+          <small>10–180</small>
+        </label>
+        <label class="field">
+          <span>Indulások / megálló</span>
+          <input id="maxDepartures" type="number" inputmode="numeric" min="1" max="20" required>
+          <small>1–20</small>
+        </label>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="h-stops">
+      <h2 id="h-stops">Megállók <span class="count" id="stop-count"></span></h2>
+      <ol class="stop-list" id="stop-list"></ol>
+      <p class="hint" id="no-stops">Még nincs megálló. Keress rá lent, és add hozzá.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="h-add">
+      <h2 id="h-add">Megálló hozzáadása</h2>
+      <label class="field">
+        <span>Keresés név alapján</span>
+        <input id="search" type="search" placeholder="pl. Deák Ferenc tér" autocomplete="off" enterkeyhint="search">
+      </label>
+      <p class="hint" id="search-status" role="status"></p>
+      <ul class="results" id="results"></ul>
+    </section>
+  </main>
+
+  <p class="loading" id="loading">Betöltés…</p>
+
+  <footer class="save-bar" id="save-bar" hidden>
+    <p class="save-msg" id="save-msg" role="status" aria-live="polite"></p>
+    <button class="btn primary" id="save" type="button" disabled>Mentés</button>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "currentTime": 1764619200000,
+  "version": 3,
+  "status": "UNAUTHORIZED",
+  "code": 401,
+  "text": "Invalid API key",
+  "data": null
+}

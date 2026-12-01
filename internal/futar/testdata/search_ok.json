@@ -1,0 +1,29 @@
+{
+  "currentTime": 1764619200000,
+  "version": 3,
+  "status": "OK",
+  "code": 200,
+  "text": "OK",
+  "data": {
+    "limitExceeded": false,
+    "entry": {
+      "stopIds": ["BKK_F00002", "BKK_F00001"],
+      "routeIds": ["BKK_0070"],
+      "alertIds": []
+    },
+    "references": {
+      "routes": {
+        "BKK_0070": { "id": "BKK_0070", "shortName": "7", "type": "BUS", "color": "1E1E1E", "textColor": "FFFFFF" },
+        "BKK_3040": { "id": "BKK_3040", "shortName": "4", "type": "TRAM", "color": "FFD800", "textColor": "000000" },
+        "BKK_3041": { "id": "BKK_3041", "shortName": "4", "type": "TRAM", "color": "FFD800", "textColor": "000000" }
+      },
+      "stops": {
+        "BKK_F00001": { "id": "BKK_F00001", "name": "Példa tér", "lat": 47.5, "lon": 19.05, "routeIds": ["BKK_0070", "BKK_3040", "BKK_3041"] },
+        "BKK_F00002": { "id": "BKK_F00002", "name": "Példa tér", "lat": 47.5, "lon": 19.06, "routeIds": ["BKK_0070", "BKK_NINCS"] },
+        "BKK_F00003": { "id": "BKK_F00003", "name": "Nem találat", "lat": 47.4, "lon": 19.0, "routeIds": [] }
+      },
+      "trips": {},
+      "alerts": {}
+    }
+  }
+}
