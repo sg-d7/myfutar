@@ -186,6 +186,3 @@ A `/settings?q=Deák` cím előre kitöltött kereséssel nyitja meg a beállít
 | A monitoron „Nem sikerült lekérdezni az indulásokat.” | A BKK nem érhető el, vagy hibás a megállóazonosító. A részletek a konzolablakban látszanak. |
 | A monitor felül „Nincs kapcsolat a szerverrel” | Leállt a `myfutar.exe`. |
 | Telefonról nem érhető el | Tűzfal: a magánhálózat engedélyezve van? A Wi-Fi „Magánhálózat”-ra van állítva? Egy hálózaton van a telefon és a gép? |
-
-Üdv,
-Simor Gábor
